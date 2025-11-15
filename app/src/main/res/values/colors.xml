@@ -1,0 +1,37 @@
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="darker_gray">#181818</color>
+    <color name="gray">@color/material_dynamic_neutral10</color>
+
+    <!-- Your existing colors -->
+    <color name="primary_color">#6200EE</color>
+    <color name="primary_variant">#3700B3</color>
+    <color name="secondary_color">#03DAC6</color>
+    <color name="secondary_variant">#018786</color>
+
+    <!-- Text Colors -->
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#018786</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FF018786</color>
+    <color name="surface">#FF018786</color>
+
+    <!-- Mood Tracking Specific Colors -->
+    <color name="mood_selected">#E8F5E8</color>
+    <color name="mood_card_background">#FAFAFA</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_line">#FF6B9B</color>
+    <color name="chart_circle">#4ECDC4</color>
+    <color name="chart_fill">#E8F4F8</color>
+
+    <color name="custom_title_color">#FF3F51B5</color>
+</resources>

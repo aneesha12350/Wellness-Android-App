@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add_mood"
+        android:title="Add Mood"
+        android:icon="@drawable/ic_add_mood"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_mood_history"
+        android:title="History"
+        android:icon="@drawable/ic_history"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_mood_analytics"
+        android:title="Analytics"
+        android:icon="@drawable/ic_chart"
+        app:showAsAction="ifRoom" />
+
+</menu>

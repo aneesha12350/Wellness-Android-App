@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/mainbg"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How are you feeling?"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:textColor="@color/primary_text" />
+
+        <!-- Category Filter -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mood Category:"
+            android:textSize="16sp"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinner_category"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Mood Selector -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select your mood:"
+            android:textSize="16sp"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_mood_selector"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Selected Mood Display -->
+        <TextView
+            android:id="@+id/tv_selected_mood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selected: 😊 Happy"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:background="@color/mood_selected"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            android:textColor="@color/primary_text" />
+
+        <!-- Date Time Selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="When did you feel this way?"
+            android:textSize="16sp"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_date_time"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Sep 20, 2025 14:30"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Note Input - SIMPLIFIED VERSION -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add a note (optional):"
+            android:textSize="16sp"
+            android:textColor="@color/gray"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_note"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="What's on your mind?"
+            android:textColor="@color/gray"
+            android:inputType="textMultiLine|textCapSentences"
+            android:gravity="top|start"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save Mood"
+            android:textSize="16sp"
+            android:enabled="false" />
+
+    </LinearLayout>
+
+</ScrollView>
